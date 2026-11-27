@@ -1,7 +1,6 @@
 # near-dup-detector
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-near-dup-detector)](https://pypi.org/project/trysac-near-dup-detector/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-near-dup-detector)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u018-near-dup-detector/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u018-near-dup-detector/actions/workflows/ci.yml)
 
 Detect near-duplicate documents with process-stable MinHash and LSH banding plus 64-bit SimHash, verified candidate pairs and deterministic clusters
@@ -12,10 +11,12 @@ Feeds, scraped pages and document collections often contain the same text with s
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-near-dup-detector
+pip install "git+https://github.com/Trysac/u018-near-dup-detector"
 # or
-uv add trysac-near-dup-detector
+uv add "git+https://github.com/Trysac/u018-near-dup-detector"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
